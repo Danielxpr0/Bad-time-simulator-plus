@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'bad-time-simulator-plus.zip'
+      - 'bad-time-simulator-plus(8).zip'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -27,7 +27,7 @@ jobs:
       - name: Prepare website files
         run: |
           mkdir -p _site extracted
-          unzip -q bad-time-simulator-plus.zip -d extracted
+          unzip -q 'bad-time-simulator-plus(8).zip' -d extracted
           cp -a extracted/c2-sans-fight-gh-pages/. _site/
           test -f _site/index.html
 
